@@ -1,0 +1,107 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Grok//10 Sample Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+
+BEGIN:VEVENT
+UID:event1@sample
+DTSTAMP:20251211T120000Z
+DTSTART:20260110T090000Z
+DTEND:20260110T100000Z
+SUMMARY:Team Stand-up Meeting
+LOCATION:Conference Room A
+DESCRIPTION:Daily stand-up. Please come prepared with blockers and yesterday's progress.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:event2@sample
+DTSTAMP:20251211T120000Z
+DTSTART:20260115T140000Z
+DTEND:20260115T170000Z
+SUMMARY:Project Phoenix Kickoff
+LOCATION:Main Auditorium + Zoom
+DESCRIPTION:Official kickoff for Project Phoenix.\n\nAgenda:\n- Welcome & vision (CEO)\n- Technical deep-dive (CTO)\n- Team introductions\n- Q&A session\n\nPlease join in person if possible\; remote participants will receive a Zoom link 24h before.\nBring your laptop for the hands-on demo in the second half.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:event3@sample
+DTSTAMP:20251211T120000Z
+DTSTART:20260120T180000Z
+DTEND:20260120T200000Z
+SUMMARY:Yoga & Mindfulness Session
+LOCATION:Wellness Studio (3rd floor)
+DESCRIPTION:Free weekly yoga class open to all employees. No experience required.\nMats and blocks provided.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:event4@sample
+DTSTAMP:20251211T120000Z
+DTSTART:20260201T000000Z
+DTEND:20260202T000000Z
+SUMMARY:Company Winter Retreat (All Day)
+LOCATION:Mountain Lodge Resort, Aspen
+DESCRIPTION:Annual company-wide off-site retreat.\n\nWhat's included:\n• Accommodation (Fri–Sun)\n• All meals & open bar\n• Skiing/snowboarding (optional)\n• Strategy workshops\n• Team-building activities\n• Evening gala dinner\n\nDeadline to RSVP: January 15th. Family members welcome for an additional fee.
+RRULE:FREQ=YEARLY
+END:VEVENT
+
+BEGIN:VEVENT
+UID:event5@sample
+DTSTAMP:20251211T120000Z
+DTSTART:20260214T120000Z
+DTEND:20260214T140000Z
+SUMMARY:Valentine's Day Potluck Lunch
+LOCATION:Office Kitchen
+DESCRIPTION:Bring a homemade dish or dessert to share! Theme: “Foods we love” ❤️\nSign-up sheet on the fridge.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:event6@sample
+DTSTAMP:20251211T120000Z
+DTSTART:20260220T100000Z
+DTEND:20260220T110000Z
+SUMMARY:Security Training (Mandatory)
+LOCATION:Online (link in email)
+DESCRIPTION:Annual information security and data privacy training.\nRequired for all staff and contractors.\nCompletion will be tracked. Duration: ~50 minutes + short quiz.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:event7@sample
+DTSTAMP:20251211T120000Z
+DTSTART:20260308T090000Z
+DTEND:20260308T180000Z
+SUMMARY:International Women's Day Conference
+LOCATION:Downtown Convention Center
+DESCRIPTION:Full-day conference celebrating International Women's Day.\n\nKeynotes:\n- Dr. Maya Chen – “Breaking the Glass Ceiling in Tech”\n- Panel: Women in AI Leadership\n- Workshops on negotiation, personal branding, and work-life integration\n\nFree registration for all employees. Lunch provided.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:event8@sample
+DTSTAMP:20251211T120000Z
+DTSTART:20260317T173000Z
+DTEND:20260317T210000Z
+SUMMARY:St. Patrick's Day Happy Hour
+LOCATION:Rooftop Bar (next building)
+DESCRIPTION:Casual after-work gathering. Green attire encouraged! ☘️\nFirst round sponsored by the social committee.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:event9@sample
+DTSTAMP:20251211T120000Z
+DTSTART:20260401T000000Z
+DTEND:20260401T235959Z
+SUMMARY:April Fools' Day – Prank Responsibly
+DESCRIPTION:Official reminder: Keep pranks kind, inclusive, and reversible.\nNo glue on chairs, no fake layoffs, no tampering with code in production. 😄\nHave fun, but let’s keep it professional!
+END:VEVENT
+
+BEGIN:VEVENT
+UID:event10@sample
+DTSTAMP:20251211T120000Z
+DTSTART:20260422T100000Z
+DTEND:20260422T113000Z
+SUMMARY:Earth Day Tree-Planting Volunteer Event
+LOCATION:City Park (meet at main entrance)
+DESCRIPTION:Celebrate Earth Day by helping plant 500 native trees!\n\nWe’ll provide:\n• Gloves & tools\n• Water and snacks\n• Company t-shirts\n\nFamily and friends welcome. Let’s make our city greener together! 🌳
+END:VEVENT
+
+END:VCALENDAR
